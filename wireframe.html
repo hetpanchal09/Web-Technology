@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudentHub Wireframe</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f5f8fb;
+            color: #1d2939;
+        }
+        .frame {
+            max-width: 1100px;
+            margin: 2rem auto;
+            padding: 1rem;
+        }
+        .panel {
+            border: 2px dashed #8b98b3;
+            border-radius: 12px;
+            background: #fff;
+            padding: 1rem 1.5rem;
+            margin-bottom: 1rem;
+        }
+        .panel h2 {
+            margin-top: 0;
+            font-size: 1.1rem;
+            color: #0f172a;
+        }
+        .row {
+            display: grid;
+            gap: 1rem;
+        }
+        .row.columns-3 {
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+        }
+        .box {
+            border: 2px dotted #cbd5e1;
+            border-radius: 10px;
+            background: #eef2ff;
+            min-height: 120px;
+            padding: 1rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+        .wireframe-description {
+            margin-top: 0.75rem;
+            color: #475569;
+        }
+    </style>
+</head>
+<body>
+    <div class="frame">
+        <div class="panel">
+            <h1>StudentHub Wireframe</h1>
+            <p class="wireframe-description">This page shows the low-fidelity wireframe layout for the StudentHub portal. Each box is a placeholder for page sections and UI components.</p>
+        </div>
+
+        <div class="panel">
+            <h2>Header / Navigation</h2>
+            <div class="box">Logo | Home | Dashboard | Courses | Resources | Announcements | Profile | Support | About</div>
+        </div>
+
+        <div class="panel">
+            <h2>Home Page Layout</h2>
+            <div class="row columns-3">
+                <div class="box">Hero section with welcome text and action buttons</div>
+                <div class="box">Feature card: Courses</div>
+                <div class="box">Feature card: Resources</div>
+            </div>
+            <div class="row columns-3" style="margin-top: 1rem;">
+                <div class="box">Feature card: Announcements</div>
+                <div class="box">Feature card: Profile</div>
+                <div class="box">Feature card: Support</div>
+            </div>
+        </div>
+
+        <div class="panel">
+            <h2>Dashboard Layout</h2>
+            <div class="box">Welcome card + quick links to all major modules</div>
+        </div>
+
+        <div class="panel">
+            <h2>Form Page Layout</h2>
+            <div class="row columns-3">
+                <div class="box">Login / Register form</div>
+                <div class="box">Input fields</div>
+                <div class="box">Submit button + secondary links</div>
+            </div>
+        </div>
+
+        <div class="panel">
+            <h2>List Page Layout</h2>
+            <div class="box">Course list, resources list, announcements list</div>
+        </div>
+
+        <div class="panel">
+            <h2>Detail Page Layout</h2>
+            <div class="box">Course details with overview, module list, and resource links</div>
+        </div>
+
+        <div class="panel">
+            <h2>Footer</h2>
+            <div class="box">Copyright text + site information</div>
+        </div>
+    </div>
+</body>
+</html>
